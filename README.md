@@ -54,3 +54,7 @@ reports/: The final summary document detailing policy recommendations.
 2. Install dependencies: pip install pandas scikit-learn seaborn statsmodels
 
 3. Run the analysis: Open notebooks/Ontario_Achievement_Analysis.ipynb in Jupyter.
+
+## AI Application
+An interactive RAG application built on this research:
+[equity-rag-app](https://github.com/msadlouni-lab/equity-rag-app)
