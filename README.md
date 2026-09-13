@@ -56,5 +56,5 @@ reports/: The final summary document detailing policy recommendations.
 3. Run the analysis: Open notebooks/Ontario_Achievement_Analysis.ipynb in Jupyter.
 
 ## AI Application
-An interactive RAG application built on this research:
+An interactive RAG application built on this research:  
 [equity-rag-app](https://github.com/msadlouni-lab/equity-rag-app)
