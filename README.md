@@ -9,11 +9,14 @@ Building on the initial exploratory analysis, this second phase introduces predi
 🎯 Key Findings
 Strongest Predictors: Socioeconomic disadvantage (low-income rates) and parental education levels (populations with no degree) are the most significant drivers of student success.
 
-Quantifiable Impact: OLS modeling confirms that a 10% increase in low-income households correlates with a 4.2-point decrease in reading achievement scores.
+Quantifiable Impact: OLS modeling confirms that a 10% increase in low-income households correlates with a 4.7-point decrease in reading achievement scores. All factors together explain about 13% of the differences between schools (R² = 0.134).
 
-Systemic Consistency: Distribution of Grade 6 Reading achievement is approximately normal with a mean of 83.2 across 6,500+ records.
+Systemic Consistency: Distribution of Grade 6 Reading achievement is approximately normal with a mean of 83.3 across 4,726 schools.
 
 Non-Factors: Population density has a negligible practical impact on achievement, suggesting that equity issues are systemic rather than geographic.
+
+📝 Correction (December 2026)
+The first version counted some schools two or three times, because the census table lists some places twice (the city or town, and the wider region). Each school is now counted once and all results were re-run: 6,513 rows became 4,726 schools. The main conclusions are unchanged. The original June 2025 report is kept in reports/ next to the corrected one.
 
 🛠️ Technical Stack & Methodologies
 Language: Python 3.9
